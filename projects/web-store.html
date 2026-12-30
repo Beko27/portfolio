@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6efe1"><meta property="og:type" content="website">
+<meta property="og:title" content="Client web store · Ticket #001 · Carl Andrei Cuizon">
+<meta property="og:description" content="A full online store for a Filipino hand-beaded bag maker: storefront, courier quotes, payment proofs, order tracking, admin, and two security audits.">
+<meta property="og:url" content="https://carl-cuizon-portfolio.vercel.app/projects/web-store.html">
+<meta property="og:image" content="https://carl-cuizon-portfolio.vercel.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../css/site.css?v=9"><link rel="stylesheet" href="../css/bao.css?v=9"><title>Client web store · Ticket #001 · Carl Andrei Cuizon</title><meta name="description" content="A full online store for a Filipino hand-beaded bag maker: storefront, courier quotes, payment proofs, order tracking, admin, and two security audits."><link rel="stylesheet" href="../css/studio.css?v=9"></head>
+<body class="bao pg">
+<header class="nav"><a class="brand" href="../index.html">← Carl Andrei Cuizon</a><ul><li><a href="../index.html#work">The desk</a></li><li><a href="mailto:carlandreicuizon@gmail.com">Contact</a></li></ul></header>
+<main>
+<section class="hero"><div class="beads" aria-hidden="true"></div>
+<div class="wrap"><div>
+  <p class="num">Ticket #001 · web store</p>
+  <h1 data-r>An online store that <em>keeps every order</em> in one place</h1>
+  <p class="lede" data-r style="--d:100ms">My client makes hand-beaded bags in the Philippines. Orders used to arrive as chat messages and payment proofs as screenshots. I built the store that catches all of it.</p>
+  <div class="pills" data-r style="--d:200ms"><span class="pill">Next.js 16</span><span class="pill">TypeScript</span><span class="pill">Zod</span><span class="pill">Vercel Blob</span><span class="pill">PostHog</span><span class="pill">Owner admin</span></div>
+</div>
+<div class="bag" data-r style="--d:150ms"><div class="frame"><img src="../assets/store-shop.webp" alt="Store shop page"></div><div class="tag a"><small>Proof received</small>Ref 4471 · new</div><div class="tag b"><small>Order</small>Pineapple clutch</div></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<p class="eyebrow">The problem</p><h2 data-r>Drag the line. See the difference.</h2>
+<p class="sub" data-r>Left: how a small shop sells through chat. Right: the same sale through the store.</p>
+<div class="ba" data-r>
+  <div class="layer chaos">
+    <div class="msg"><small>Customer · 9:41 PM</small>Hi! Is the pineapple clutch still available??</div>
+    <div class="stick" style="--r:-3deg">which one did she mean? check photos</div>
+    <div class="msg me"><small>Shop</small>Yes po! ₱8,900. GCash or bank?</div>
+    <div class="msg"><small>Customer · 9:58 PM</small>GCash. here's the screenshot <i>[blurry image]</i></div>
+    <div class="msg warn"><small>Shop · next day</small>Wait, is this the same reference number as another order?</div>
+    <div class="stick" style="--r:2deg;background:#ffb4a8">LBC or Grab? what's the fee to Cebu??</div>
+    <div class="msg"><small>Customer · 3 days later</small>Hello? any update on my order?</div>
+    <div class="msg me"><small>Shop</small>Sorry po, checking...</div>
+  </div>
+  <div class="layer after"><img src="../assets/store-shop.webp" alt="Store shop with 17 pieces"></div>
+  <span class="tagl l">The old way: DMs</span><span class="tagl r">The store</span>
+  <div class="handle"></div><input type="range" min="2" max="98" value="50" aria-label="Compare before and after">
+</div></div></section>
+
+<section class="sec"><div class="wrap"><p class="eyebrow">The journey</p><h2 data-r>One order, four moments.</h2><p class="sub" data-r>Swipe or scroll sideways.</p></div>
+<div class="strip" data-r>
+  <article class="step"><div class="n">1</div><h3>Pick a piece</h3><p>17 pieces, bags and wallets, with an in-stock filter and a waitlist for sold-out ones.</p><div class="mini"><div>Pineapple clutch <span>₱8,900</span></div><div class="on">Beetle clutch <span>₱6,200</span></div><div>Sisig pouch <span>₱3,000</span></div></div></article>
+  <article class="step"><div class="n">2</div><h3>Get a courier quote</h3><p>LBC, Grab or Lalamove, with a live Lalamove quote and a delivery estimate by address.</p><div class="mini"><div>LBC <span>₱150</span></div><div>Grab <span>₱120</span></div><div class="on">Lalamove · live <span>₱95</span></div></div></article>
+  <article class="step"><div class="n">3</div><h3>Pay and send proof</h3><p>E-wallet, QR Ph or bank transfer. A reused reference number gets flagged on the order.</p><div class="mini"><span class="upl">Drop proof of payment</span><div>Reference <span>4471</span></div></div></article>
+  <article class="step"><div class="n">4</div><h3>Track it</h3><p>The owner confirms in the admin; the buyer follows each step on a tracking page and gets branded emails.</p><div class="mini"><div class="trk"><i></i><i></i><i></i><i></i></div><div>Handed to courier <span>✓</span></div></div></article>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<p class="eyebrow">Try it</p><h2 data-r>Place a (pretend) order.</h2>
+<p class="sub" data-r>A tiny working copy of the checkout flow. Nothing is sent anywhere.</p>
+<div class="shop">
+  <div class="box"><h3>1. Pick a piece</h3><div class="items" id="items"></div>
+    <h3 style="margin-top:22px">2. Courier</h3><div class="opts" id="courier"><button class="on" data-fee="150">LBC · ₱150</button><button data-fee="120">Grab · ₱120</button><button data-fee="95">Lalamove · ₱95 (live quote)</button></div>
+    <h3 style="margin-top:12px">3. Pay</h3><div class="opts" id="pay"><button class="on">GCash</button><button>QR Ph</button><button>Bank transfer</button></div>
+    <div class="row"><span id="total" style="font:800 24px Bricolage Grotesque">Total ₱0</span><button class="b" id="send" disabled>Send order request</button></div>
+    <p class="note">Then the buyer sends a proof of payment and follows the order on a tracking page.</p></div>
+  <div class="box"><h3>Order tracking</h3><ul class="steps" id="steps"><li><i>1</i>Order request received</li><li><i>2</i>Proof of payment received</li><li><i>3</i>Owner confirms payment</li><li><i>4</i>Packed and handed to courier</li></ul>
+    <div class="row"><button class="b" id="proof" disabled>Send proof</button><span id="ref"></span></div><p class="note" id="msgs">Add a piece to begin.</p></div>
+</div></div></section>
+
+<section class="sec"><div class="wrap"><p class="eyebrow">In motion</p><h2 data-r>The real store, scrolled by hand.</h2>
+<div class="case" data-r><video data-clip muted loop playsinline preload="metadata" poster="../assets/store-shop.webp"><source src="../assets/clips/store.webm" type="video/webm"></video></div></div></section>
+
+<section class="sec"><div class="wrap"><p class="eyebrow">The inventory</p><h2 data-r>Built end to end.</h2>
+<ul class="inv">
+<li data-r><b>Storefront</b><p>Product pages with structured data, news, in-stock filter and a "notify me" waitlist.</p><em>Customer</em></li>
+<li data-r><b>Checkout</b><p>Courier choice with a live Lalamove quote, address and map pickers, vouchers, delivery estimates.</p><em>Customer</em></li>
+<li data-r><b>Payments</b><p>E-wallet, QR Ph or bank transfer with proof upload; reused reference numbers are flagged.</p><em>Customer</em></li>
+<li data-r><b>Owner admin</b><p>Orders, products, vouchers, payments, delivery, pages, news and chat, with the proof on each order card.</p><em>Owner</em></li>
+<li data-r><b>Emails</b><p>Branded emails for order updates, contact messages and payment proofs, to buyer and owner.</p><em>Both</em></li>
+<li data-r><b>Chat assistant</b><p>Answers common shop questions, with a safety gate and PII redaction before any provider call.</p><em>Customer</em></li>
+</ul></div></section>
+
+<section class="sec"><div class="wrap"><div class="vault">
+<p class="eyebrow">Trust</p><h2 data-r>I attacked my own store. Twice.</h2>
+<p class="sub" data-r>Two source-review security audits, run before launch. I fixed what they found.</p>
+<div class="stats">
+<div data-r><div class="stat">2</div><p>audit runs across the whole codebase</p></div>
+<div data-r style="--d:80ms"><div class="stat">12</div><p>hardening notes from the second run, plus one medium finding on the chat assistant's prompt-injection filtering</p></div>
+<div data-r style="--d:160ms"><div class="stat">0</div><p>confirmed vulnerabilities in the first run; its one lead was unthrottled anonymous email triggers</p></div></div>
+<ul class="fixes"><li data-r>Local-only dev server</li><li data-r>Shared login rate limit</li><li data-r>Bot check on contact and payment-proof forms</li><li data-r>No links allowed in checkout fields</li></ul>
+</div></div></section>
+
+<div class="wrap"><div class="next"><a href="../index.html#work"><small>Back to the desk</small>All tickets</a><a href="homebase.html"><small>Next ticket · #002</small>Homebase →</a></div></div>
+</main>
+<script type="module" src="../js/project.js"></script>
+<script type="module">
+const P=[['Pineapple clutch',8900,20],['Beetle clutch',6200,140],['Sisig pouch',3000,260]];
+const items=document.getElementById('items');let cart=null,sent=false,fee=150;
+P.forEach(([n,p,h],i)=>{const d=document.createElement('div');d.className='item';d.innerHTML='<div class="ph" style="--h:'+h+'deg"><i></i></div><div class="i"><b>'+n+'</b><span>₱'+p.toLocaleString()+'</span></div>';d.onclick=()=>{if(sent)return;cart=i;render();};items.appendChild(d);});
+const total=document.getElementById('total'),send=document.getElementById('send'),proof=document.getElementById('proof'),steps=[...document.querySelectorAll('#steps li')],msgs=document.getElementById('msgs'),ref=document.getElementById('ref');
+const pick=(sel,fn)=>document.querySelectorAll(sel+' button').forEach(b=>b.onclick=()=>{document.querySelectorAll(sel+' button').forEach(x=>x.classList.remove('on'));b.classList.add('on');fn&&fn(b);});
+pick('#courier',b=>{fee=+b.dataset.fee;render();});pick('#pay');
+function render(){document.querySelectorAll('.item').forEach((d,i)=>d.classList.toggle('sel',i===cart));total.textContent='Total ₱'+(cart==null?0:P[cart][1]+fee).toLocaleString();send.disabled=cart==null||sent;if(cart!=null&&!sent)msgs.textContent='Ready. Press "Send order request".';}
+const step=n=>steps[n].classList.add('on');
+send.onclick=()=>{sent=true;send.disabled=true;step(0);proof.disabled=false;msgs.textContent='The owner sees this order in the admin. Now send your proof of payment.';};
+proof.onclick=()=>{proof.disabled=true;ref.innerHTML='<span class="badge">Ref 4471 · new</span>';step(1);msgs.textContent='Proof received. The owner is emailed and the proof shows on the order card. A repeated reference number would be flagged.';setTimeout(()=>{step(2);msgs.textContent='Payment confirmed by the owner.';},1500);setTimeout(()=>{step(3);msgs.textContent='Handed to the courier. The buyer sees every step on their tracking page.';},3000);};
+</script>
+</body></html>

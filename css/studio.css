@@ -1,0 +1,87 @@
+/* clean studio: light layer over the per-project stylesheets */
+:root{--bg:#f6efe1;--s1:#fff;--s2:#efe7d6;--tx:#14211f;--mu:#4d5c58;--v:#0f6b63;--t:#0f6b63;--g:#0f6b63;--c:#0f6b63;--a:#8a5200;--r:#b23a28;--p:#b23a28;--y:#f7b733;--line:rgba(11,61,57,.16)}
+html,body.pg{background:var(--bg);color:var(--tx)}
+.pg h1,.pg h2,.pg h3,.pg .hi{color:var(--tx)}
+.pg .eyebrow,.pg .num,.pg .next a small{color:#b23a28}
+.pg .lede,.pg .sub{color:var(--mu)}
+.pg .pill{background:#fff;color:var(--tx);box-shadow:inset 0 0 0 1px var(--line)}
+.pg :is(.today,.box,.tile,.step,.vault,.win){box-shadow:0 20px 50px rgba(11,61,57,.12),inset 0 0 0 1px var(--line)}
+.pg :is(.shot,.ba,.case){box-shadow:0 30px 60px rgba(11,61,57,.18),0 0 0 1px var(--line)}
+.pg .chaos{background:#e8e2d4;color:var(--tx)}
+.pg .msg{color:var(--tx)}
+.pg input.t{border-color:var(--line)}
+.pg .b{background:var(--deep);color:var(--cream)}.pg .b:hover{background:var(--coral);color:#fff}.pg .b.o{background:transparent;color:var(--deep);box-shadow:inset 0 0 0 2px var(--deep)}
+
+.hb .tile.big{background:linear-gradient(160deg,#dcefe9,#fff)}.hb .tile .gl{color:rgba(11,61,57,.07)}
+.hb .goal em,.hb .bucket{box-shadow:inset 0 0 0 1px var(--line)}.hb .goal em{background:var(--line)}
+.hb .opts button{background:#e2eeea;color:var(--deep)}.hb .opts button:hover{background:var(--deep);color:#fff}
+.hb .bucket h4{color:var(--teal)}
+
+.bao .beads{opacity:.22}.bao .hero:before{background:radial-gradient(ellipse 60% 70% at 28% 50%,var(--bg) 35%,rgba(246,239,225,.5) 70%,transparent),linear-gradient(0deg,var(--bg),transparent 25%)}
+.bao .hero h1 em{background:none;color:#b23a28}
+.bao .seal{color:#8a5200;border-color:#8a5200}
+.bao .tag{background:#fff;color:var(--tx)}.bao .tag.b{border-color:#8a5200}.bao .tag.b small{color:#8a5200}
+.bao .mini{background:var(--bg)}.bao .mini div{background:#fff}.bao .mini .on{background:var(--teal);color:#fff}.bao .mini .trk{background:none}
+.bao .step .n{-webkit-text-stroke-color:#8a5200}
+.bao .opts button{background:#efe7d6;color:var(--tx)}.bao .opts button.on{background:var(--deep);color:#fff}
+.bao .item .ph i{background:radial-gradient(circle,transparent 0 36%,rgba(255,255,255,.85) 40%) 0 0/16px 16px}
+.bao :is(.inv,.inv li){border-color:var(--line)}.bao .fixes li{background:var(--bg)}
+.bao .steps li i{background:var(--s2)}.bao .steps li.on i,.bao .badge{background:var(--teal);color:#fff}
+.bao .stat{background:none;color:#b23a28}
+.bao .ba .tagl.r{color:#fff}
+
+body.dt:before{display:none}
+.dt :is(.caps,.sum,.tk){background:var(--bg)}
+.dt .pill{box-shadow:inset 0 0 0 1px var(--line)}
+.dt .tabs button{background:#fff;box-shadow:inset 0 0 0 1px var(--line)}.dt .tabs button.on{background:var(--deep);color:#fff}
+.dt .badge,.dt .ba .tagl.r,.dt .ba .handle:after{color:#fff}
+.dt :is(.spec td,.va .chk,.va .day div){border-color:var(--line)}
+.va .note-lab{background:#fdf1d3;box-shadow:inset 0 0 0 1px rgba(138,82,0,.35)}
+.va .tag.p1{color:#fff}.va .tag.p2{background:var(--a);color:#fff}.va .tag.p3{background:#f4e2b4;color:#5c3700}
+.va .chk,.va .day div{border-color:var(--line)}
+
+/* spacing and one content width */
+.pg .wrap{max-width:1184px;padding-inline:var(--gutter)}
+.pg .nav{padding-inline:max(var(--gutter),calc((100% - 1184px)/2 + var(--gutter)))}
+.pg :is(section.sec,section.blk){padding:64px 0}
+.pg .hero{padding:112px 0 48px;min-height:0}
+.pg .next{padding:40px 0 56px}
+.bao .strip{scroll-padding-left:max(var(--gutter),calc((100% - 1184px)/2 + var(--gutter)));padding-inline:max(var(--gutter),calc((100% - 1184px)/2 + var(--gutter)))}
+.pg .hero h1{font-size:clamp(40px,4.8vw,68px);text-wrap:balance}
+.dt .cur{display:none}
+/* comparison labels get their own band */
+.pg .ba .layer{padding-top:52px}.pg .ba .tagl{top:11px}
+.va .note-lab{max-width:none}
+.hb .tile b small{font:700 12px "Hanken Grotesk";color:var(--accent);margin-left:6px}
+@media(max-width:600px){.pg :is(section.sec,section.blk){padding:40px 0}}
+
+/* each project keeps its own colour */
+.bao{--accent:#b23a28}.hb{--accent:#5340c9}.hb.mm{--accent:#b81f6f}.dt{--accent:#14703f}.dt.va{--accent:#8a5200}
+body.pg{--v:var(--accent);--g:var(--accent);--t:var(--accent);--c:var(--accent)}
+.pg .eyebrow,.pg .num,.pg .next a small,.pg .stat{color:var(--accent)}
+.pg .hero h1 em{color:var(--accent)}
+.pg .seal{color:var(--accent);border-color:var(--accent)}.pg .seal b{background:var(--accent)}.pg .seal b i{color:#fff}
+.pg .pill{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--accent) 35%,transparent)}
+.pg .next a:hover{color:var(--accent)}
+.pg .b,.dt .tabs button.on{background:var(--accent);color:#fff}.pg .b:hover{background:var(--tx)}.pg .b.o{background:transparent;color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.hb .tile.big{background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 16%,#fff),#fff)}
+.hb .opts button{background:color-mix(in srgb,var(--accent) 12%,#fff);color:var(--accent)}
+.hb .hero:before{background:radial-gradient(600px 400px at 85% 20%,color-mix(in srgb,var(--accent) 22%,transparent),transparent)}
+.hb .case{background:var(--accent)}
+.bao .case{background:linear-gradient(135deg,var(--accent),var(--y))}
+.pg .tag.b{background:#fff;color:var(--tx)}.pg .tag.b:hover{background:#fff;transform:none}
+.pg .btn{background:var(--accent);color:#fff}.pg .btn:hover{background:var(--tx)}
+@media(max-width:599px){.pg.dt .nav{padding-inline:10px}.pg.dt .brand{font-size:13px;padding:7px 10px}.pg.dt .nav li a{font-size:12px;padding:6px 7px}}
+@media(max-width:379px){.pg:not(.dt) .nav{padding-inline:10px}.pg:not(.dt) .brand{font-size:13px;padding:7px 10px}.pg:not(.dt) .nav li a{font-size:13px;padding:6px 8px}}
+
+/* unslop: flat surfaces, no washes, no loops */
+.pg .pill{font-family:"Hanken Grotesk",sans-serif}
+.hb .hero:before,.bao .hero:before,.pg .beads,.pg .blob,.pg .tile .gl{display:none}
+.hb .tile.big,.pg .vault{background:#fff}
+.hb .case,.bao .case{background:var(--s1);box-shadow:0 0 0 1px var(--line)}
+.bao .tag{animation:none}
+.dt .eyebrow:before{content:none}
+.pg :is(.eyebrow,.num,.ba .tagl,.next a small,.inv em,.tag small,.bucket h4,.today h3,.tk h4,.badge,.pill){letter-spacing:normal}
+body.pg .pills .pill{background:none;box-shadow:none;border-radius:0;padding:0;color:var(--mu)}
+.bao{--accent:#b23a28}.hb{--accent:#5340c9}.hb.cb{--accent:#0f6f8f}.dt{--accent:#14703f}.dt.va{--accent:#8a5200}
+.pg .cabframe{display:block;width:100%;height:min(720px,76vh);border:0;border-radius:16px;background:#141415}

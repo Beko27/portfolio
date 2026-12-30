@@ -1,0 +1,84 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6efe1"><meta property="og:type" content="website">
+<meta property="og:title" content="Homebase · Ticket #002 · Carl Andrei Cuizon">
+<meta property="og:description" content="A personal dashboard that picks the top three, sorts anything you type with AI, keeps projects moving and sends push reminders.">
+<meta property="og:url" content="https://carl-cuizon-portfolio.vercel.app/projects/homebase.html">
+<meta property="og:image" content="https://carl-cuizon-portfolio.vercel.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../css/site.css?v=9"><link rel="stylesheet" href="../css/hb.css?v=9"><title>Homebase · Ticket #002 · Carl Andrei Cuizon</title><meta name="description" content="A personal dashboard that picks the top three, sorts anything you type with AI, keeps projects moving and sends push reminders."><link rel="stylesheet" href="../css/studio.css?v=9"></head>
+<body class="hb pg">
+<header class="nav"><a class="brand" href="../index.html">← Carl Andrei Cuizon</a><ul><li><a href="../index.html#work">The desk</a></li><li><a href="mailto:carlandreicuizon@gmail.com">Contact</a></li></ul></header>
+<main>
+<section class="hero"><div class="wrap">
+<div><p class="eyebrow">Ticket #002 · personal app</p>
+<h1 data-r>A dashboard that says <em>what to do first</em></h1>
+<p class="lede" data-r style="--d:100ms">Homebase is the dashboard I open at the start of every shift. It answers one question: what first? The screens here use demo data.</p>
+<div class="pills" data-r style="--d:200ms"><span class="pill">Next.js 16</span><span class="pill">Neon Postgres</span><span class="pill">Web Push</span><span class="pill">Electron desktop app</span><span class="pill">AI with free-tier fallback</span></div></div>
+<div class="today" data-r style="--d:150ms"><h3>Today · demo</h3><div class="hi">Top 3 for today</div>
+<ul class="top3" id="top3"><li><i>✓</i>Send invoice to Client A<small>money</small></li><li><i>✓</i>Portfolio shots<small>project</small></li><li><i>✓</i>Reply to quote<small>inbox</small></li></ul>
+<div class="goal"><span>Money this month <b id="pct">60%</b></span><em><i id="bar"></i></em></div>
+<p class="hint">Tap a task. It's live.</p></div>
+</div></section>
+
+<section class="sec"><div class="wrap"><div class="shot" data-r><img src="../assets/homebase.webp" alt="Homebase dashboard with demo data"></div></div></section>
+
+<section class="sec"><div class="wrap">
+<p class="eyebrow">The problem</p><h2 data-r>Twelve tabs and a sticky note, or one screen.</h2>
+<p class="sub" data-r>Drag the line.</p>
+<div class="ba" data-r>
+  <div class="layer chaos">
+    <div class="stick" style="--r:-4deg">call back client?? (who)</div><div class="stick" style="--r:3deg;background:#ffb4a8">invoice, due when?</div>
+    <div class="stick" style="--r:-1deg;background:#b9e6d3">idea: weekly digest!!</div><div class="msg warn"><small>Phone · missed</small>Reminder: did you promise to send that today?</div>
+    <div class="stick" style="--r:2deg">buy printer ink</div><div class="stick" style="--r:-3deg;background:#cfd8ff">project X... when did I last touch it</div>
+    <div class="msg"><small>Notes app · 214 notes</small>untitled, untitled, untitled...</div><div class="stick" style="--r:4deg">where did the money go this month</div>
+  </div>
+  <div class="layer after"><img src="../assets/homebase.webp" alt="Homebase dashboard"></div>
+  <span class="tagl l">Before</span><span class="tagl r">Homebase</span><div class="handle"></div><input type="range" min="2" max="98" value="50" aria-label="Compare before and after">
+</div></div></section>
+
+<section class="sec"><div class="wrap">
+<p class="eyebrow">Try it</p><h2 data-r>Dump a thought. Watch it get sorted.</h2>
+<p class="sub" data-r>Type anything, or tap a sample. The real app uses an AI model; this demo uses simple keyword rules so it works offline.</p>
+<div class="lab">
+  <div class="box"><h3>Quick capture</h3>
+    <input class="t" id="cap" placeholder="e.g. call the supplier about the quote" autocomplete="off">
+    <div class="opts" id="samples"><button>buy printer ink</button><button>invoice client A by friday</button><button>idea: weekly digest email</button><button>pay electricity bill</button></div>
+    <div class="buckets" id="buckets"><div class="bucket" data-b="Today"><h4>Today</h4></div><div class="bucket" data-b="Projects"><h4>Projects</h4></div><div class="bucket" data-b="Money"><h4>Money</h4></div><div class="bucket" data-b="Errands"><h4>Errands</h4></div></div>
+    <p class="note">Nothing here leaves the page.</p></div>
+  <div class="box"><h3>Reminders on your phone</h3>
+    <div class="phone"><div class="scr"><div class="push" id="push"><b>Homebase · due now</b>Send invoice to Client A</div><p style="margin-top:130px;text-align:center;opacity:.85;font-weight:700">Lock screen</p></div></div>
+    <div style="text-align:center"><button class="b" id="ring" style="margin-top:16px">Simulate a reminder</button></div>
+    <p class="note">In the real app a scheduled job runs every 15 minutes and sends a Web Push to the installed app.</p></div>
+</div></div></section>
+
+<section class="sec"><div class="wrap">
+<p class="eyebrow">In motion</p><h2 data-r>Capture, sort, remind.</h2>
+<div class="case" data-r><video data-clip muted loop playsinline preload="metadata" poster="../assets/homebase.webp"><source src="../assets/clips/homebase.webm" type="video/webm"></video></div></div></section>
+
+<section class="sec"><div class="wrap"><p class="eyebrow">What's inside</p><h2 data-r>One app, one habit.</h2>
+<div class="bento">
+<div class="tile big" data-r><b>Today</b><p>The top three, anything due, an inbox and an ask-AI box. Opens fast, no passcode re-typing.</p><span class="gl">1</span></div>
+<div class="tile w3" data-r><b>Desktop alerts</b><p>The Windows app checks every minute and shows new alerts as popups.</p></div>
+<div class="tile w3" data-r style="--d:80ms"><b>Works with Claude</b><p>A built-in MCP server lets Claude Code read, search, add and edit notes. It can never delete.</p></div>
+<div class="tile w3" data-r style="--d:80ms"><b>Projects</b><p>Each project shows momentum, so one that goes quiet gets flagged instead of forgotten. Park it with a reason, or log a win.</p></div>
+<div class="tile w3" data-r style="--d:120ms"><b>Money</b><p>Income this month against a goal, split by stream.</p></div>
+<div class="tile w2" data-r><b>Works everywhere</b><p>Installs on iPhone as an app and runs as a Windows desktop app.</p></div>
+<div class="tile w2" data-r style="--d:80ms"><b>Reliable AI</b><p>Tries one free AI provider and falls back to another, so sorting keeps working.</p></div>
+<div class="tile w2" data-r style="--d:160ms"><b>Private by design</b><p>Single-user, one lock, signed cookie. The source repo is private.</p></div>
+</div></div></section>
+
+<div class="wrap"><div class="next"><a href="web-store.html"><small>Previous · #001</small>← Client store</a><a href="maimai-queue.html"><small>Next · #003</small>Maimai queue →</a></div></div>
+</main>
+<script type="module" src="../js/project.js"></script>
+<script type="module">
+const rules=[['Money',/invoice|pay|bill|bank|salary|₱|\$|budget/i],['Projects',/idea|project|build|feature|launch|site|app/i],['Errands',/buy|pick up|ink|grocer|errand|print|mail/i],['Today',/.*/]];
+const cap=document.getElementById('cap');
+function sort(t){t=t.trim();if(!t)return;const [b]=rules.find(([,r])=>r.test(t));const box=document.querySelector('[data-b="'+b+'"]');const c=document.createElement('span');c.className='chip';c.textContent=t;box.appendChild(c);cap.value='';}
+cap.addEventListener('keydown',e=>e.key==='Enter'&&sort(cap.value));
+document.querySelectorAll('#samples button').forEach(b=>b.onclick=()=>sort(b.textContent));
+const push=document.getElementById('push');document.getElementById('ring').onclick=()=>{push.classList.add('on');setTimeout(()=>push.classList.remove('on'),3200);};
+const lis=[...document.querySelectorAll('#top3 li')],bar=document.getElementById('bar'),pct=document.getElementById('pct');
+lis.forEach(li=>li.onclick=()=>{li.classList.toggle('done');const n=60+lis.filter(x=>x.classList.contains('done')).length*13;bar.style.width=n+'%';pct.textContent=n+'%';});
+</script>
+</body></html>

@@ -1,0 +1,10 @@
+node_modules
+mocks
+styles.css
+package.json
+package-lock.json
+
+assets/sukireply.webp
+assets/store-home.webp
+assets/linkedin-banner.png
+assets/baobeads-product.webp

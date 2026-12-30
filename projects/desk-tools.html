@@ -1,0 +1,76 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6efe1"><meta property="og:type" content="website">
+<meta property="og:title" content="Live Transcriber and TicketHelper · Carl Andrei Cuizon">
+<meta property="og:description" content="Two Windows tools: live captions and meeting summaries that run on your own PC, and a support-ticket drafting assistant.">
+<meta property="og:url" content="https://carl-cuizon-portfolio.vercel.app/projects/desk-tools.html">
+<meta property="og:image" content="https://carl-cuizon-portfolio.vercel.app/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../css/site.css?v=9"><link rel="stylesheet" href="../css/dt.css?v=9"><title>Live Transcriber and TicketHelper · Carl Andrei Cuizon</title><meta name="description" content="Two Windows tools: live captions and meeting summaries that run on your own PC, and a support-ticket drafting assistant."><link rel="stylesheet" href="../css/studio.css?v=9"></head>
+<body class="dt pg">
+<header class="nav"><a class="brand" href="../index.html">← Carl Andrei Cuizon</a><ul><li><a href="../index.html#work">The desk</a></li><li><a href="mailto:carlandreicuizon@gmail.com">Contact</a></li></ul></header>
+<main>
+<section class="hero"><div class="wrap">
+<p class="eyebrow">Tickets #005 &amp; #006 · desktop tools</p>
+<h1 data-r>Call notes written and <em>replies drafted</em></h1>
+<p class="lede" data-r style="--d:100ms">Two small Windows tools I built because I was tired of missing words on calls and retyping the same support reply. Both can run entirely on your own PC. Screens use demo data.</p>
+<div class="pills" data-r style="--d:200ms"><span class="pill">Python</span><span class="pill">faster-whisper</span><span class="pill">Ollama (local AI)</span><span class="pill">PyInstaller</span><span class="pill">Automated tests</span></div>
+<div class="win heroshot" data-r><div class="bar"><i></i><i></i><i></i><span>livetranscriber.exe</span></div><img src="../assets/livetranscriber.webp" alt="Live Transcriber with demo captions"></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<p class="eyebrow">pick a tool</p><h2 data-r>Two tools. Try both.</h2>
+<div class="tabs" role="tablist"><button class="on" data-tab="lt">#005 Live Transcriber</button><button data-tab="th">#006 TicketHelper</button></div>
+
+<div class="pane on win" id="p-lt"><div class="bar"><i></i><i></i><i></i><span>Live Transcriber · scripted demo</span></div><div class="body">
+<p class="sub" style="margin-bottom:18px">Captions for whatever your PC plays, plus your own mic in another colour, using speech recognition on the PC itself.</p>
+<div class="tr"><div><div class="ctl"><button class="b" id="lt-play">Play</button><button class="b o" id="lt-mic">Mic: on</button></div><div class="caps" id="caps"></div></div>
+<div><div class="ctl"><button class="b" id="lt-sum" disabled>Summarize with local AI</button></div><div class="sum" id="sum">Play the demo, then summarize.</div><p class="note">Everything stays on this PC. Long meetings are read in parts, so a small local model can handle an hour-long call.</p></div></div></div></div>
+
+<div class="pane win" id="p-th"><div class="bar"><i></i><i></i><i></i><span>TicketHelper · demo</span></div><div class="body">
+<p class="sub" style="margin-bottom:18px">Pick up a ticket, see your best-matching saved macros, add what you found, and get a draft in your own wording.</p>
+<div class="th"><div class="tk"><h4>1 · Ticket</h4>"Hi, I bought the starter pack yesterday and the items never showed up in my account. Order #000-DEMO."
+<h4 style="margin-top:16px">2 · Best-matching macros</h4><div class="opts" id="macros"><button class="on" data-m="0">Purchase not delivered · 94%</button><button data-m="1">Account recovery · 71%</button><button data-m="2">Refund policy · 58%</button></div></div>
+<div class="tk"><h4>3 · Draft reply</h4><div id="draft" class="draft"></div><div style="margin-top:12px"><button class="b" id="copy">Copy reply</button><span id="copied" class="badge" style="display:none">Copied. Next ticket →</span></div><div class="keys"><kbd>Ctrl+1</kbd> copy reply <kbd>Ctrl+2</kbd> copy note <kbd>Ctrl+3</kbd> log &amp; next</div></div></div></div></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+<p class="eyebrow">before / after</p><h2 data-r>Reply drafted before you finish reading.</h2>
+<p class="sub" data-r>Drag the line.</p>
+<div class="ba" data-r>
+  <div class="layer chaos"><div class="msg"><small>Ticket</small>"I bought the starter pack and the items never showed up."</div><div class="stick">search the macro list... which one was it?</div><div class="msg me"><small>You, typing</small>Hi there, thanks for letting us know and sorry for the wait. We found your purchase and</div><div class="stick" style="--r:3deg;background:#ffb4a8">then write the internal note too</div></div>
+  <div class="layer after"><img src="../assets/tickethelper.webp" alt="TicketHelper"></div>
+  <span class="tagl l">Typing it again</span><span class="tagl r">TicketHelper</span><div class="handle"></div><input type="range" min="2" max="98" value="50" aria-label="Compare before and after">
+</div></div></section>
+
+<section class="sec"><div class="wrap"><p class="eyebrow">recording</p><h2 data-r>Both demos, recorded.</h2>
+<div class="win case" data-r><div class="bar"><i></i><i></i><i></i><span>demo.webm</span></div><video data-clip muted loop playsinline preload="metadata" poster="../assets/livetranscriber.webp"><source src="../assets/clips/desk-tools.webm" type="video/webm"></video></div></div></section>
+
+<section class="sec"><div class="wrap"><p class="eyebrow">spec sheet</p><h2 data-r>Private by default.</h2>
+<table class="spec" data-r>
+<tr><td>speech</td><td>faster-whisper runs on the PC, using the GPU when there is one, otherwise the CPU.</td></tr>
+<tr><td>summaries</td><td>Meeting notes written by a local model through Ollama. No audio leaves the machine.</td></tr>
+<tr><td>package</td><td>Live Transcriber builds to a single Windows app with PyInstaller.</td></tr>
+<tr><td>macros</td><td>TicketHelper drafts from your own saved macros, flags words that sound like AI, and keeps your tone.</td></tr>
+<tr><td>hotkeys</td><td>One shortcut to load a ticket, one to copy the reply, one to copy the note, one to log it and move on.</td></tr>
+<tr><td>tests</td><td>TicketHelper ships with an automated test suite covering drafting, macros, editing and stats.</td></tr>
+</table></div></section>
+
+<div class="wrap"><div class="next"><a href="cab-check.html"><small>Previous · #004</small>← Cab check</a><a href="admin-va-samples.html"><small>Next · #007</small>Admin and VA samples →</a></div></div>
+</main>
+<script type="module" src="../js/project.js"></script>
+<script type="module">
+const macros=['Hi there,\n\nThanks for letting us know, and sorry for the wait. We found your purchase and added the items to your account. Please restart the game and they should appear.\n\nKind regards','Hi there,\n\nSorry you are locked out. Please use the account recovery link on the login screen and follow the steps. If it does not arrive in 10 minutes, reply here and we will check it for you.\n\nKind regards','Hi there,\n\nThanks for getting in touch. Refunds depend on the purchase date and what was used. Could you tell us the order number so we can check it?\n\nKind regards'];
+const draft=document.getElementById('draft');let ty;
+function type(i){clearInterval(ty);draft.textContent='';const s=macros[i];let k=0;ty=setInterval(()=>{draft.textContent=s.slice(0,++k);if(k>=s.length)clearInterval(ty);},14);}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.tabs button').forEach(x=>x.classList.toggle('on',x===b));document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id==='p-'+b.dataset.tab));if(b.dataset.tab==='th')type(+document.querySelector('#macros .on').dataset.m);});
+const script=[['pc','So before we move on, let us recap the timeline for the migration.'],['pc','The new system goes live on the fifteenth, and training starts the week before.'],['me','Got it. Can we confirm who owns the rollback plan?'],['pc','That is the infrastructure team. I will send the contact list after the call.']];
+const caps=document.getElementById('caps'),play=document.getElementById('lt-play'),mic=document.getElementById('lt-mic'),sum=document.getElementById('lt-sum');let timers=[],micOn=true,running=false;
+function run(){caps.innerHTML='';running=true;play.textContent='Pause';let t=0;script.forEach(([w,txt],i)=>{if(w==='me'&&!micOn)return;t+=1500;timers.push(setTimeout(()=>{const p=document.createElement('p');p.className=w;p.textContent=(w==='me'?'You: ':'')+txt;caps.appendChild(p);if(i===script.length-1){sum.disabled=false;running=false;play.textContent='Replay';}},t));});}
+play.onclick=()=>{if(running){timers.forEach(clearTimeout);running=false;play.textContent='Play';}else run();};
+mic.onclick=()=>{micOn=!micOn;mic.textContent='Mic: '+(micOn?'on':'off');};
+sum.onclick=()=>{document.getElementById('sum').innerHTML='<b>Notes</b><br>• Go-live on the 15th; team training the week before.<br>• Open item: who owns the rollback plan, answered: the infrastructure team.<br>• Action: contact list to be sent after the call.';};
+document.querySelectorAll('#macros button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#macros button').forEach(x=>x.classList.remove('on'));b.classList.add('on');type(+b.dataset.m);document.getElementById('copied').style.display='none';});
+document.getElementById('copy').onclick=()=>{navigator.clipboard?.writeText(draft.textContent).catch(()=>{});document.getElementById('copied').style.display='inline-block';};
+</script>
+</body></html>

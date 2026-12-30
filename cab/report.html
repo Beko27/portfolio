@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141415">
+<title>Report a cab problem</title>
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="images/favicon-64.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/report.css">
+<script type="importmap">{ "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.188.0/build/three.module.js", "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.188.0/examples/jsm/" } }</script>
+<script type="module" src="js/report.js"></script>
+</head>
+<body>
+<div id="stage" aria-label="3D cab. Drag to turn, pinch or scroll to zoom, tap a part to report it. The Pick from a list button lists the same parts." role="application"></div>
+
+<header class="bar">
+  <h1>Cab check <small>maimai · Ayala Feliz</small></h1>
+  <div class="row">
+    <div class="seg" role="group" aria-label="Cab drawing">
+      <button type="button" data-mode="3d" aria-pressed="true">3D</button>
+      <button type="button" data-mode="2d" aria-pressed="false">2D</button>
+    </div>
+    <a class="btn" href="./">Queue</a>
+  </div>
+</header>
+
+<p class="loading" id="loading" role="status">Loading the cab…</p>
+
+<nav class="dock" aria-label="Cab controls">
+  <button type="button" class="btn back" id="to-list" hidden>← Back to problems</button>
+  <div class="panel">
+    <p class="note" id="demo" hidden>Demo: reports aren't saved.</p>
+    <p class="note warn" id="down" role="status" hidden>Reports are down. Tell a mod instead.</p>
+    <div class="slow" id="slow" role="status" hidden>
+      <span>Running slow?</span>
+      <button type="button" class="go" data-mode="2d">Use the simple view</button>
+      <button type="button" class="x" id="slow-no" aria-label="No thanks">×</button>
+    </div>
+    <p class="how" id="how" aria-live="polite">Tap the screen or button that's broken.</p>
+    <div class="views">
+    <div class="seg wide" role="group" aria-label="Camera view">
+      <button type="button" data-view="all" aria-pressed="true">Whole cab</button>
+      <button type="button" data-view="1P" aria-pressed="false">1P</button>
+      <button type="button" data-view="2P" aria-pressed="false">2P</button>
+    </div>
+    <button type="button" class="btn" id="parts-btn">Pick from a list</button>
+    </div>
+    <div class="pickbar" id="pickbar" hidden>
+      <span id="picked" role="status"></span>
+      <button type="button" class="btn" id="pick-no">Cancel</button>
+      <button type="button" class="go" id="pick-go">Report</button>
+    </div>
+    <div class="actions" id="actions">
+      <button type="button" class="btn side p1" data-list="1P">See left (1P) problems <b>0</b></button>
+      <button type="button" class="btn side p2" data-list="2P">See right (2P) problems <b>0</b></button>
+    </div>
+  </div>
+</nav>
+
+<dialog class="sheet" id="dlg" aria-labelledby="dlg-h">
+  <form method="dialog" id="form" novalidate>
+    <button type="button" class="link to-parts" id="to-parts" hidden>← Back to the list</button>
+    <div class="head"><h2 id="dlg-h">Report</h2><button type="button" class="x" data-close aria-label="Close">×</button></div>
+    <p class="hint" id="already" hidden></p>
+    <fieldset class="picks" id="problems"><legend>What is wrong?</legend></fieldset>
+    <label>Details <span>optional</span><textarea name="note" maxlength="200" rows="2" placeholder="e.g. misses hits on fast songs"></textarea></label>
+    <label>Your in-game name <span>optional, only mods see it</span><input name="name" maxlength="8" autocomplete="nickname" autocapitalize="characters" autocorrect="off" spellcheck="false"></label>
+    <div id="ts"></div>
+    <div class="send">
+      <p class="err" role="alert"></p>
+      <button class="go" type="submit">Send report</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="sheet" id="list" aria-labelledby="list-h">
+  <div class="head"><h2 id="list-h">Problems</h2><button type="button" class="x" data-close aria-label="Close">×</button></div>
+  <div class="seg wide" role="group" aria-label="Side">
+    <button type="button" class="side p1" data-list="1P" aria-pressed="true">1P <b>0</b></button>
+    <button type="button" class="side p2" data-list="2P" aria-pressed="false">2P <b>0</b></button>
+  </div>
+  <div id="health" class="health"></div>
+  <ul class="reports" id="open"></ul>
+  <div id="fixed-wrap" hidden><h3>Recently resolved</h3><ul class="reports" id="fixed"></ul></div>
+  <button type="button" class="link" id="mod">Mod log in</button>
+  <form id="gate" hidden novalidate>
+    <label>Mod passphrase <input name="pin" type="password" autocomplete="current-password" autocapitalize="off" required></label>
+    <p class="err" role="alert"></p>
+    <button class="go" type="submit">Log in</button>
+  </form>
+</dialog>
+
+<dialog class="sheet" id="parts" aria-labelledby="parts-h">
+  <div class="head"><h2 id="parts-h">Pick a part</h2><button type="button" class="x" data-close aria-label="Close">×</button></div>
+  <div class="seg wide" role="group" aria-label="Side">
+    <button type="button" class="side p1" data-side="1P" aria-pressed="true">1P (left)</button>
+    <button type="button" class="side p2" data-side="2P" aria-pressed="false">2P (right)</button>
+  </div>
+  <div id="groups"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

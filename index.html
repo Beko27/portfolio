@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carl Andrei Cuizon · IT support who builds tools</title>
+<meta name="description" content="Tech support by trade, builder by habit. Online stores, queue apps, personal dashboards, desktop tools and automation, each built to remove something that kept repeating.">
+<meta name="theme-color" content="#f6efe1">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Carl Andrei Cuizon · IT support who builds tools">
+<meta property="og:description" content="Tech support by trade, builder by habit. Online stores, queue apps, personal dashboards, desktop tools and automation, each built to remove something that kept repeating.">
+<meta property="og:url" content="https://carl-cuizon-portfolio.vercel.app/">
+<meta property="og:image" content="https://carl-cuizon-portfolio.vercel.app/assets/og.png?v=4">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=9">
+<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<header class="nav">
+  <a class="brand" href="#top">Carl Andrei Cuizon</a>
+  <ul><li><a href="#about">About</a></li><li><a href="#work">Work</a></li><li><a href="#history">History</a></li><li><a href="#contact">Contact</a></li></ul>
+</header>
+
+<main id="top">
+  <section class="scene hero" data-cam="hero" data-screen="idle">
+    <div class="panel">
+      <p class="kicker"><i></i>Ticket #000 · open</p>
+      <h1 aria-label="I kept fixing the same problems, so I built the tools.">
+        <span class="w" style="--i:0"><span>I</span></span> <span class="w" style="--i:1"><span>kept</span></span> <span class="w" style="--i:2"><span>fixing</span></span> <span class="w" style="--i:3"><span>the</span></span> <span class="w" style="--i:4"><span>same</span></span> <span class="w" style="--i:5"><span>problems.</span></span>
+        <span class="w" style="--i:6"><em><span>So</span></em></span> <span class="w" style="--i:7"><em><span>I</span></em></span> <span class="w" style="--i:8"><em><span>built</span></em></span> <span class="w" style="--i:9"><em><span>tools.</span></em></span>
+      </h1>
+      <p class="lede" data-r>Tech support by trade, builder by habit. Six tickets are open on this desk. Scroll to close them.</p>
+      <div class="hint" data-r style="--d:150ms"><b></b>Scroll · or click Suki</div>
+    </div>
+  </section>
+
+  <section class="scene" id="fix" data-cam="wide" data-screen="idle">
+    <div class="panel wide" data-r>
+      <p class="num">Open a ticket</p>
+      <h2 class="q">What do you need fixed?</h2>
+      <ul class="fixlist">
+        <li><a href="projects/web-store.html"><span><h3>Orders get lost in chat</h3><p>An online store with payment proofs, order tracking and an owner admin.</p></span><i aria-hidden="true">&rarr;</i></a></li>
+        <li><a href="projects/homebase.html"><span><h3>Tasks slip and nobody notices</h3><p>A dashboard that picks the top three, sorts new items and sends reminders.</p></span><i aria-hidden="true">&rarr;</i></a></li>
+        <li><a href="projects/maimai-queue.html"><span><h3>People line up and keep asking how long</h3><p>A phone queue with wait estimates.</p></span><i aria-hidden="true">&rarr;</i></a></li>
+        <li><a href="projects/cab-check.html"><span><h3>Broken things go unreported</h3><p>A 3D model people tap to report the exact part.</p></span><i aria-hidden="true">&rarr;</i></a></li>
+        <li><a href="projects/desk-tools.html"><span><h3>The same replies get typed all day</h3><p>Desktop tools that draft replies from your saved answers and take call notes.</p></span><i aria-hidden="true">&rarr;</i></a></li>
+        <li><a href="projects/admin-va-samples.html"><span><h3>The inbox is a mess</h3><p>Worked samples of triage, client onboarding and calendar planning.</p></span><i aria-hidden="true">&rarr;</i></a></li>
+      </ul>
+      <a class="btn fixcta" href="mailto:carlandreicuizon@gmail.com?subject=I%20have%20a%20problem%20to%20fix">Email me about yours</a>
+    </div>
+  </section>
+
+  <section class="scene" id="about" data-cam="about" data-screen="idle">
+    <div class="panel" data-r>
+      <p class="num">Who's at the desk</p>
+      <h2 class="q">Support by trade. Builder by habit.</h2>
+      <p>I work remote technical support: managing tickets, troubleshooting and escalating to the right team. Before that I handled payments, leads and high call volume.</p>
+      <p>When a task repeats three times, it annoys me. Then I build the thing that does it. Everything on this desk started that way.</p>
+      <ul class="chips"><li>Tickets &amp; incidents</li><li>Troubleshooting</li><li>Payments</li><li>Automation</li><li>Web &amp; desktop apps</li></ul>
+    </div>
+  </section>
+
+  <section class="scene" id="work" data-cam="left" data-screen="store-shop">
+    <div class="panel" data-r>
+      <img class="cardshot" src="assets/store-shop.webp" alt="Online store for hand-beaded bags">
+      <p class="num">Ticket #001 · client web store</p>
+      <h2 class="q">A store that keeps every order in one place</h2>
+      <p>A full online store built for a client, a Filipino maker of hand-beaded bags: storefront, courier quotes, payment proofs, order tracking and an owner admin. I built it end to end, then security-audited it twice.</p>
+      <ul class="chips"><li>Next.js</li><li>TypeScript</li><li>Admin panel</li><li>Security audits</li></ul>
+      <a class="btn" href="projects/web-store.html">Open the ticket <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+
+  <section class="scene right" data-cam="right" data-screen="homebase">
+    <div class="panel" data-r>
+      <img class="cardshot" src="assets/homebase.webp" alt="Homebase dashboard (demo data)">
+      <p class="num">Ticket #002 · personal app</p>
+      <h2 class="q">A dashboard that says what to do first</h2>
+      <p>Homebase is the dashboard I open at the start of every shift. It picks the top three, sorts anything I type with AI, keeps projects from quietly dying, and pings my phone when something is due.</p>
+      <ul class="chips"><li>PWA + desktop</li><li>Postgres</li><li>Web Push</li><li>AI sorting</li></ul>
+      <a class="btn" href="projects/homebase.html">Open the ticket <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+
+  <section class="scene" data-cam="left" data-screen="maimai">
+    <div class="panel" data-r>
+      <img class="cardshot" src="assets/maimai.webp" alt="Maimai queue on a phone (demo data)">
+      <p class="num">Ticket #003 · live app</p>
+      <h2 class="q">The arcade queue book, now on every phone</h2>
+      <p>A phone-first web app that runs the line for a maimai arcade cabinet. Players join from their own phone, see who is playing and how long they will wait.</p>
+      <ul class="chips"><li>Supabase</li><li>Realtime queue</li><li>Install to phone</li><li>In real use</li></ul>
+      <a class="btn" href="projects/maimai-queue.html">Open the ticket <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+
+  <section class="scene right" data-cam="right" data-screen="cabcheck">
+    <div class="panel" data-r>
+      <img class="cardshot" src="assets/cabcheck.webp" alt="3D arcade cabinet used to report broken parts">
+      <p class="num">Ticket #004 · 3D report tool</p>
+      <h2 class="q">Tap the broken part on a 3D cabinet</h2>
+      <p>Players turn a model of the maimai cabinet, tap the screen or button that is broken and send a report to the mods.</p>
+      <ul class="chips"><li>three.js</li><li>Blender model</li><li>2D fallback</li></ul>
+      <a class="btn" href="projects/cab-check.html">Try the cabinet <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+
+  <section class="scene" data-cam="left" data-screen="livetranscriber,tickethelper">
+    <div class="panel" data-r>
+      <img class="cardshot" src="assets/livetranscriber.webp" alt="Live Transcriber (demo data)">
+      <p class="num">Tickets #005 &amp; #006 · desktop tools</p>
+      <h2 class="q">Call notes written and replies drafted</h2>
+      <p>Live Transcriber captions anything the PC plays, on the PC itself, and summarises meetings with a local AI. TicketHelper drafts the reply and internal note for each support ticket from your own macros.</p>
+      <ul class="chips"><li>Python</li><li>Local AI</li><li>Whisper</li><li>Windows apps</li></ul>
+      <a class="btn" href="projects/desk-tools.html">Open the tickets <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a> <a class="btn alt" href="projects/admin-va-samples.html">Admin &amp; VA samples <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+
+  <section class="scene" id="crew" data-cam="cast" data-screen="idle">
+    <div class="panel" data-r>
+      <p class="num">The crew</p>
+      <h2 class="q">Three Sukis, three shifts.</h2>
+      <p>Suki is my desk mascot, so the whole team sits on the shelf. Click each one.</p>
+      <ul class="chips"><li>Support Suki · headset</li><li>Builder Suki · hard hat</li><li>Night-shift Suki · sleepy</li></ul>
+    </div>
+  </section>
+
+  <section class="scene" id="history" data-cam="wide" data-screen="idle">
+    <div class="panel wide" data-r>
+      <p class="num">Ticket history</p>
+      <h2 class="q">Where I've closed tickets for a living</h2>
+      <ul class="history">
+        <li><b>Technical Support Specialist, 5CA <span class="status">NOW</span></b><small>Remote · Sep 2025 – Present</small><span>Email and Zendesk support: troubleshooting, escalation, root-cause analysis, SLA targets.</span></li>
+        <li><b>Marketing Associate, RealPage</b><small>Ortigas · Apr – Jul 2025</small><span>60–80 calls and 30+ emails a day; 600+ property tours scheduled a month.</span></li>
+        <li><b>Back-end Support Specialist, JN Trading Corp</b><small>Remote · Jan – Sep 2024</small><span>100+ payments a day; transaction checks that caught discrepancies and fraud.</span></li>
+        <li><b>Operations (Job Verification), TaskUs</b><small>Quezon City · Sep – Dec 2023</small><span>50–60 listings verified daily across voice and non-voice work.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="scene right" id="contact" data-cam="end" data-screen="idle">
+    <div class="panel" data-r>
+      <p class="num">Your ticket</p>
+      <h2 class="q">Resolved? Open a new one.</h2>
+      <p>Open to support, operations and automation roles. Resumes are tailored per role; ask and I'll send the right one.</p>
+      <a class="btn" href="mailto:carlandreicuizon@gmail.com">carlandreicuizon@gmail.com</a>
+    </div>
+  </section>
+</main>
+<footer class="foot"><span>© 2026 Carl Andrei Cuizon · Philippines</span><span>Built by hand with three.js. Click Suki.</span></footer>
+<div class="bubble" id="bubble"></div>
+<noscript><p class="noscript">This site uses JavaScript for its 3D desk. Contact: carlandreicuizon@gmail.com</p></noscript>
+<script type="module" src="js/main.js?v=9"></script>
+</body>
+</html>
