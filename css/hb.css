@@ -1,7 +1,7 @@
 :root{--bg:#090d17;--s1:#111828;--s2:#1a2338;--tx:#eef2fb;--mu:#9fb0cc;--v:#8f7cff;--g:#3ecf8e;--a:#ffb454;--r:#ff6b81}
 html{background:var(--bg)}body.hb{background:var(--bg);color:var(--tx)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,48px)}
-.eyebrow{font:700 13px "Hanken Grotesk";letter-spacing:.02em;color:var(--g);margin:0 0 14px}
+.eyebrow{font:700 13px system-ui,sans-serif;letter-spacing:.02em;color:var(--g);margin:0 0 14px}
 .hb h2{font-size:clamp(30px,4.6vw,60px);max-width:17ch;margin-bottom:16px}.sub{max-width:620px;color:var(--mu);margin:0 0 34px}
 section.sec{padding:clamp(56px,8vw,110px) 0}
 /* hero: the Top 3 widget IS the hero */
@@ -10,10 +10,10 @@ section.sec{padding:clamp(56px,8vw,110px) 0}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1fr 440px;gap:clamp(24px,5vw,70px);align-items:center}
 .hero h1{font-size:clamp(42px,6vw,88px);letter-spacing:-.035em}.hero h1 em{font-style:normal;color:var(--v)}
 .hero .lede{color:var(--mu);margin-top:22px;max-width:520px}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.pill{font-weight:700;font-size:13px;padding:6px 14px;border-radius:99px;background:var(--s1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
-.seal{display:inline-flex;align-items:center;gap:12px;border:2px solid var(--g);color:var(--g);border-radius:999px;padding:8px 16px 8px 10px;font:800 12px/1.2 "Hanken Grotesk";letter-spacing:.12em;text-transform:uppercase;transform:rotate(-2deg);margin-top:24px}.seal b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--g)}.seal b i{font:900 14px "Bricolage Grotesque";color:var(--bg);font-style:normal;letter-spacing:0}.seal small{display:block;font-weight:600;opacity:.8;text-transform:none;letter-spacing:.05em;font-size:11px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.pill{font-weight:700;font-size:13px;padding:6px 14px;border-radius:8px;background:var(--s1);box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+.seal{display:inline-flex;align-items:center;gap:12px;border:2px solid var(--g);color:var(--g);border-radius:8px;padding:8px 16px 8px 10px;font:800 12px/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;transform:rotate(-2deg);margin-top:24px}.seal b{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--g)}.seal b i{font:900 14px "Bricolage Grotesque";color:var(--bg);font-style:normal;letter-spacing:0}.seal small{display:block;font-weight:600;opacity:.8;text-transform:none;letter-spacing:.05em;font-size:11px}
 .today{background:var(--s1);border-radius:34px;padding:26px;box-shadow:0 40px 90px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.1)}
-.today h3{font-size:15px;font:700 13px "Hanken Grotesk";letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin:0 0 4px}.today .hi{font:800 30px "Bricolage Grotesque";margin-bottom:16px}
+.today h3{font-size:15px;font:700 13px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mu);margin:0 0 4px}.today .hi{font:800 30px "Bricolage Grotesque";margin-bottom:16px}
 .top3{list-style:none;margin:0;padding:0;display:grid;gap:10px}.top3 li{display:flex;gap:14px;align-items:center;background:var(--s2);border-radius:18px;padding:14px 16px;cursor:pointer;font-weight:700;transition:.35s var(--ease);user-select:none}
 .top3 li i{flex:none;width:26px;height:26px;border-radius:9px;border:2px solid var(--v);display:grid;place-items:center;font-style:normal;color:transparent;transition:.3s}
 .top3 li.done{opacity:.5;text-decoration:line-through}.top3 li.done i{background:var(--g);border-color:var(--g);color:var(--bg)}
@@ -24,7 +24,7 @@ section.sec{padding:clamp(56px,8vw,110px) 0}
 /* before/after */
 .ba{position:relative;border-radius:26px;overflow:hidden;background:#000;box-shadow:0 40px 90px rgba(0,0,0,.5),0 0 0 1px rgba(255,255,255,.12);user-select:none;touch-action:pan-y;aspect-ratio:16/9;max-height:78vh}
 .ba .layer{position:absolute;inset:0}.ba .after{clip-path:inset(0 0 0 var(--p,50%))}
-.ba .tagl{position:absolute;top:16px;padding:6px 14px;border-radius:99px;font:800 12px "Hanken Grotesk";letter-spacing:.1em;text-transform:uppercase;background:var(--r);color:#fff;z-index:3}.ba .tagl.l{left:16px}.ba .tagl.r{right:16px;background:var(--v)}
+.ba .tagl{position:absolute;top:16px;padding:6px 14px;border-radius:8px;font:800 12px system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--r);color:#fff;z-index:3}.ba .tagl.l{left:16px}.ba .tagl.r{right:16px;background:var(--v)}
 .ba .handle{position:absolute;top:0;bottom:0;left:var(--p,50%);width:4px;margin-left:-2px;background:#fff;z-index:4;cursor:ew-resize}.ba .handle:after{content:"↔";position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:#fff;color:#090d17;display:grid;place-items:center;font-size:20px;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 .ba input[type=range]{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize;z-index:5}.ba img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block}
 .chaos{background:#1a1712;padding:26px;display:grid;grid-template-columns:1fr 1fr;gap:12px;font-size:14px;overflow:hidden;align-content:start;color:#2a2418}
@@ -33,15 +33,15 @@ section.sec{padding:clamp(56px,8vw,110px) 0}
 /* capture sorter */
 .lab{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(18px,3vw,36px);align-items:start}
 .box{background:var(--s1);border-radius:26px;padding:clamp(18px,2.4vw,30px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}.box h3{font-size:22px;margin-bottom:12px}
-input.t{width:100%;font:600 16px "Hanken Grotesk";padding:13px 16px;border-radius:16px;border:2px solid rgba(255,255,255,.18);background:var(--s2);color:var(--tx)}input.t::placeholder{color:#7f90ad}input.t:focus{outline:none;border-color:var(--v)}
-.opts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.opts button{font:700 14px "Hanken Grotesk";border:0;border-radius:99px;padding:8px 14px;background:rgba(143,124,255,.18);color:#d9d2ff;cursor:pointer}.opts button:hover{background:var(--v);color:#fff}
-.buckets{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.bucket{background:var(--s2);border-radius:18px;padding:12px 14px;min-height:96px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}.bucket h4{margin:0 0 8px;font:800 12px "Hanken Grotesk";letter-spacing:.12em;text-transform:uppercase}
+input.t{width:100%;font:600 16px system-ui,sans-serif;padding:13px 16px;border-radius:16px;border:2px solid rgba(255,255,255,.18);background:var(--s2);color:var(--tx)}input.t::placeholder{color:#7f90ad}input.t:focus{outline:none;border-color:var(--v)}
+.opts{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.opts button{font:700 14px system-ui,sans-serif;border:0;border-radius:8px;padding:8px 14px;background:rgba(143,124,255,.18);color:#d9d2ff;cursor:pointer}.opts button:hover{background:var(--v);color:#fff}
+.buckets{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.bucket{background:var(--s2);border-radius:18px;padding:12px 14px;min-height:96px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}.bucket h4{margin:0 0 8px;font:800 12px system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase}
 .bucket[data-b=Today] h4{color:var(--a)}.bucket[data-b=Projects] h4{color:var(--v)}.bucket[data-b=Money] h4{color:var(--g)}.bucket[data-b=Errands] h4{color:var(--r)}
 .chip{display:block;background:#fff;color:#0d1426;border-radius:10px;padding:7px 11px;margin:5px 0;font-size:14px;font-weight:700;animation:pop .5s var(--ease)}@keyframes pop{from{transform:scale(.8) translateY(-8px);opacity:0}}
 .note{font-size:14px;color:var(--mu);margin:12px 0 0}
 .phone{width:min(250px,100%);margin:0 auto;border-radius:38px;background:#04060c;padding:11px;box-shadow:0 30px 60px rgba(0,0,0,.6),0 0 0 2px #2a3550}.phone .scr{background:linear-gradient(#2b3a67,#56427e);border-radius:28px;min-height:300px;padding:18px 12px;color:#fff;position:relative;overflow:hidden}
 .push{background:rgba(255,255,255,.96);color:#14211f;border-radius:16px;padding:10px 12px;font-size:13px;transform:translateY(-140%);transition:transform .6s var(--ease);box-shadow:0 10px 30px rgba(0,0,0,.3)}.push.on{transform:none}.push b{display:block}
-.b{font:700 15px "Hanken Grotesk";border:0;border-radius:99px;padding:11px 18px;background:var(--v);color:#fff;cursor:pointer;transition:.25s var(--ease)}.b:hover{background:var(--g);color:#06140d;transform:translateY(-2px)}
+.b{font:700 15px system-ui,sans-serif;border:0;border-radius:8px;padding:11px 18px;background:var(--v);color:#fff;cursor:pointer;transition:.25s var(--ease)}.b:hover{background:var(--g);color:#06140d;transform:translateY(-2px)}
 /* bento */
 .bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(150px,auto);gap:14px}
 .tile{background:var(--s1);border-radius:26px;padding:24px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);position:relative;overflow:hidden;transition:.4s var(--ease)}.tile:hover{transform:translateY(-4px);box-shadow:inset 0 0 0 1px var(--v)}
@@ -49,5 +49,5 @@ input.t{width:100%;font:600 16px "Hanken Grotesk";padding:13px 16px;border-radiu
 .tile.big{grid-column:span 3;grid-row:span 2;background:linear-gradient(160deg,#2a2160,var(--s1))}.tile.w3{grid-column:span 3}.tile.w2{grid-column:span 2}.tile.big b{font-size:34px}
 .tile .gl{position:absolute;right:-20px;bottom:-30px;font:800 150px/1 "Bricolage Grotesque";color:rgba(255,255,255,.05)}
 .case{max-width:980px;margin:0 auto;padding:12px;border-radius:30px;background:linear-gradient(135deg,var(--v),var(--g));box-shadow:0 40px 90px rgba(0,0,0,.5)}.case video{display:block;width:100%;border-radius:20px;background:#000}
-.next{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:60px 0 80px}.next a{font:800 clamp(24px,3.4vw,44px)/1.05 "Bricolage Grotesque";text-decoration:none;letter-spacing:-.02em;display:block}.next a small{display:block;font:700 12px "Hanken Grotesk";letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:8px}.next a:hover{color:var(--v)}
+.next{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:60px 0 80px}.next a{font:800 clamp(24px,3.4vw,44px)/1.05 "Bricolage Grotesque";text-decoration:none;letter-spacing:-.02em;display:block}.next a small{display:block;font:700 12px system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:8px}.next a:hover{color:var(--v)}
 @media(max-width:900px){.hero .wrap,.lab{grid-template-columns:1fr}.bento{grid-template-columns:1fr 1fr}.tile.big,.tile.w3,.tile.w2{grid-column:span 2}.tile.big{grid-row:auto}.chaos{grid-template-columns:1fr}.ba{aspect-ratio:4/3}}

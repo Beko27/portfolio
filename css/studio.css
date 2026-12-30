@@ -52,7 +52,7 @@ body.dt:before{display:none}
 /* comparison labels get their own band */
 .pg .ba .layer{padding-top:52px}.pg .ba .tagl{top:11px}
 .va .note-lab{max-width:none}
-.hb .tile b small{font:700 12px "Hanken Grotesk";color:var(--accent);margin-left:6px}
+.hb .tile b small{font:700 12px system-ui,sans-serif;color:var(--accent);margin-left:6px}
 @media(max-width:600px){.pg :is(section.sec,section.blk){padding:40px 0}}
 
 /* each project keeps its own colour */
@@ -75,7 +75,7 @@ body.pg{--v:var(--accent);--g:var(--accent);--t:var(--accent);--c:var(--accent)}
 @media(max-width:379px){.pg:not(.dt) .nav{padding-inline:10px}.pg:not(.dt) .brand{font-size:13px;padding:7px 10px}.pg:not(.dt) .nav li a{font-size:13px;padding:6px 8px}}
 
 /* unslop: flat surfaces, no washes, no loops */
-.pg .pill{font-family:"Hanken Grotesk",sans-serif}
+.pg .pill{font-family:system-ui,sans-serif}
 .hb .hero:before,.bao .hero:before,.pg .beads,.pg .blob,.pg .tile .gl{display:none}
 .hb .tile.big,.pg .vault{background:#fff}
 .hb .case,.bao .case{background:var(--s1);box-shadow:0 0 0 1px var(--line)}

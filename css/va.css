@@ -17,7 +17,7 @@
 .va .chk input{margin-top:4px;accent-color:var(--g);width:16px;height:16px}
 .va .chk label{cursor:pointer;flex:1}.va .chk em{color:var(--mu);font-style:normal}
 .va .chk input:checked+label{color:var(--mu);text-decoration:line-through}
-.va .prog{height:8px;border-radius:99px;background:var(--s2);overflow:hidden;margin:8px 0 14px}
+.va .prog{height:8px;border-radius:4px;background:var(--s2);overflow:hidden;margin:8px 0 14px}
 .va .prog i{display:block;height:100%;width:100%;background:var(--g);transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease)}
 .va .day{display:grid;grid-template-columns:64px 1fr;font:500 14px/1.45 var(--mono)}
 .va .day div{padding:8px 0;border-top:1px dashed rgba(255,255,255,.14)}.va .day .t{color:var(--g)}.va .day small{display:block;color:var(--mu)}.va .day .fx{color:var(--a);font-weight:700}

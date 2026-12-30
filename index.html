@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="cab/images/favicon-64.png"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carl Andrei Cuizon · IT support who builds tools</title>
 <meta name="description" content="Tech support by trade, builder by habit. Online stores, queue apps, personal dashboards, desktop tools and automation, each built to remove something that kept repeating.">
 <meta name="theme-color" content="#f6efe1">
@@ -14,11 +14,14 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="preload" as="image" href="assets/poster.webp?v=10" media="(min-width:900px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/poster-m.webp?v=10" media="(max-width:899px)" fetchpriority="high">
 <link rel="preload" href="fonts/bricolage-grotesque-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/site.css?v=9">
-<script type="importmap">{"imports":{"three":"./vendor/three/build/three.module.js","three/addons/":"./vendor/three/examples/jsm/"}}</script>
+<link rel="stylesheet" href="css/site.css?v=10">
+<script type="importmap">{"imports":{"three":"./vendor/three-187/build/three.module.js","three/addons/":"./vendor/three-187/examples/jsm/"}}</script>
 </head>
 <body>
+<picture class="poster"><source media="(max-width:899px)" srcset="assets/poster-m.webp?v=10" width="618" height="1373"><img src="assets/poster.webp?v=10" alt="" width="1920" height="900" fetchpriority="high"></picture>
 <canvas id="stage" aria-hidden="true"></canvas>
 <header class="nav">
   <a class="brand" href="#top">Carl Andrei Cuizon</a>
@@ -33,8 +36,8 @@
         <span class="w" style="--i:0"><span>I</span></span> <span class="w" style="--i:1"><span>kept</span></span> <span class="w" style="--i:2"><span>fixing</span></span> <span class="w" style="--i:3"><span>the</span></span> <span class="w" style="--i:4"><span>same</span></span> <span class="w" style="--i:5"><span>problems.</span></span>
         <span class="w" style="--i:6"><em><span>So</span></em></span> <span class="w" style="--i:7"><em><span>I</span></em></span> <span class="w" style="--i:8"><em><span>built</span></em></span> <span class="w" style="--i:9"><em><span>tools.</span></em></span>
       </h1>
-      <p class="lede" data-r>Tech support by trade, builder by habit. Six tickets are open on this desk. Scroll to close them.</p>
-      <div class="hint" data-r style="--d:150ms"><b></b>Scroll · or click Suki</div>
+      <p class="lede">Tech support by trade, builder by habit. Six tickets are open on this desk. Scroll to close them.</p>
+      <div class="hint"><b></b>Scroll · or click Suki</div>
     </div>
   </section>
 
@@ -66,7 +69,7 @@
 
   <section class="scene" id="work" data-cam="left" data-screen="store-shop">
     <div class="panel" data-r>
-      <img class="cardshot" src="assets/store-shop.webp" alt="Online store for hand-beaded bags">
+      <img class="cardshot" src="assets/store-shop.webp?v=10" alt="Online store for hand-beaded bags" width="1440" height="900" decoding="async" loading="lazy" srcset="assets/store-shop-720.webp?v=10 720w, assets/store-shop.webp?v=10 1440w" sizes="(max-width:760px) 92vw, 1120px">
       <p class="num">Ticket #001 · client web store</p>
       <h2 class="q">A store that keeps every order in one place</h2>
       <p>A full online store built for a client, a Filipino maker of hand-beaded bags: storefront, courier quotes, payment proofs, order tracking and an owner admin. I built it end to end, then security-audited it twice.</p>
@@ -77,7 +80,7 @@
 
   <section class="scene right" data-cam="right" data-screen="homebase">
     <div class="panel" data-r>
-      <img class="cardshot" src="assets/homebase.webp" alt="Homebase dashboard (demo data)">
+      <img class="cardshot" src="assets/homebase.webp?v=10" alt="Homebase dashboard (demo data)" width="1280" height="800" decoding="async" loading="lazy" srcset="assets/homebase-720.webp?v=10 720w, assets/homebase.webp?v=10 1280w" sizes="(max-width:760px) 92vw, 1120px">
       <p class="num">Ticket #002 · personal app</p>
       <h2 class="q">A dashboard that says what to do first</h2>
       <p>Homebase is the dashboard I open at the start of every shift. It picks the top three, sorts anything I type with AI, keeps projects from quietly dying, and pings my phone when something is due.</p>
@@ -88,7 +91,7 @@
 
   <section class="scene" data-cam="left" data-screen="maimai">
     <div class="panel" data-r>
-      <img class="cardshot" src="assets/maimai.webp" alt="Maimai queue on a phone (demo data)">
+      <img class="cardshot" src="assets/maimai.webp?v=10" alt="Maimai queue on a phone (demo data)" width="1280" height="800" decoding="async" loading="lazy">
       <p class="num">Ticket #003 · live app</p>
       <h2 class="q">The arcade queue book, now on every phone</h2>
       <p>A phone-first web app that runs the line for a maimai arcade cabinet. Players join from their own phone, see who is playing and how long they will wait.</p>
@@ -99,7 +102,7 @@
 
   <section class="scene right" data-cam="right" data-screen="cabcheck">
     <div class="panel" data-r>
-      <img class="cardshot" src="assets/cabcheck.webp" alt="3D arcade cabinet used to report broken parts">
+      <img class="cardshot" src="assets/cabcheck.webp?v=10" alt="3D arcade cabinet used to report broken parts" width="1280" height="800" decoding="async" loading="lazy">
       <p class="num">Ticket #004 · 3D report tool</p>
       <h2 class="q">Tap the broken part on a 3D cabinet</h2>
       <p>Players turn a model of the maimai cabinet, tap the screen or button that is broken and send a report to the mods.</p>
@@ -110,7 +113,7 @@
 
   <section class="scene" data-cam="left" data-screen="livetranscriber,tickethelper">
     <div class="panel" data-r>
-      <img class="cardshot" src="assets/livetranscriber.webp" alt="Live Transcriber (demo data)">
+      <img class="cardshot" src="assets/livetranscriber.webp?v=10" alt="Live Transcriber (demo data)" width="940" height="529" decoding="async" loading="lazy" srcset="assets/livetranscriber-720.webp?v=10 720w, assets/livetranscriber.webp?v=10 940w" sizes="(max-width:760px) 92vw, 1120px">
       <p class="num">Tickets #005 &amp; #006 · desktop tools</p>
       <h2 class="q">Call notes written and replies drafted</h2>
       <p>Live Transcriber captions anything the PC plays, on the PC itself, and summarises meetings with a local AI. TicketHelper drafts the reply and internal note for each support ticket from your own macros.</p>
@@ -153,6 +156,6 @@
 <footer class="foot"><span>© 2026 Carl Andrei Cuizon · Philippines</span><span>Built by hand with three.js. Click Suki.</span></footer>
 <div class="bubble" id="bubble"></div>
 <noscript><p class="noscript">This site uses JavaScript for its 3D desk. Contact: carlandreicuizon@gmail.com</p></noscript>
-<script type="module" src="js/main.js?v=9"></script>
+<script type="module" src="js/main.js?v=11"></script>
 </body>
 </html>

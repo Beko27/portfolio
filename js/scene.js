@@ -126,7 +126,7 @@ export function createScene(canvas, { onReady } = {}) {
   const glow = new THREE.PointLight(0xdff8f2, 2.4, 5, 2); glow.position.set(0, 1.7, 1.4); monitor.add(glow);
 
   const sticky = (txt, color, x, y, rot) => {
-    const t = canvasTex(128, 128, (g) => { g.fillStyle = hex(color); g.fillRect(0, 0, 128, 128); g.fillStyle = '#14211f'; g.font = '700 20px Hanken Grotesk, sans-serif'; g.textAlign = 'center'; txt.split('\n').forEach((l, i) => g.fillText(l, 64, 56 + i * 24)); });
+    const t = canvasTex(128, 128, (g) => { g.fillStyle = hex(color); g.fillRect(0, 0, 128, 128); g.fillStyle = '#14211f'; g.font = '700 20px system-ui, sans-serif'; g.textAlign = 'center'; txt.split('\n').forEach((l, i) => g.fillText(l, 64, 56 + i * 24)); });
     const m = new THREE.Mesh(new THREE.PlaneGeometry(0.42, 0.42), new THREE.MeshStandardMaterial({ map: t, roughness: 0.9 }));
     m.position.set(x, y, 0.11); m.rotation.z = rot; m.castShadow = true; m.userData.keep = true; monitor.add(m);
   };
@@ -145,15 +145,15 @@ export function createScene(canvas, { onReady } = {}) {
   const queue = [['#4821', 'VPN drops overnight', 'ESC'], ['#4822', 'Password reset', 'OPEN'], ['#4823', 'Printer offline', 'OPEN'], ['#4824', 'New starter laptop', 'NEW'], ['#4825', 'MFA not prompting', 'OPEN'], ['#4826', 'Shared drive access', 'DONE']];
   function drawQueue(t) {
     const g = q2x; g.fillStyle = '#0a2f2b'; g.fillRect(0, 0, 512, 640);
-    g.fillStyle = '#9be7ff'; g.font = '700 30px Hanken Grotesk, sans-serif'; g.fillText('Queue · tonight', 24, 54);
+    g.fillStyle = '#9be7ff'; g.font = '700 30px system-ui, sans-serif'; g.fillText('Queue · tonight', 24, 54);
     const phase = Math.floor(t / 4) % queue.length;
     queue.forEach(([id, title, st], i) => {
       const y = 90 + i * 88, done = i < phase, cur = i === phase;
       g.fillStyle = cur ? '#14504a' : '#0f423d'; g.beginPath(); g.roundRect(18, y, 476, 74, 14); g.fill();
       if (cur) { g.strokeStyle = '#f7b733'; g.lineWidth = 3; g.stroke(); }
-      g.fillStyle = done ? '#5fd39a' : '#9be7ff'; g.font = '700 22px Hanken Grotesk'; g.fillText(id, 34, y + 30);
-      g.fillStyle = '#f6efe1'; g.font = '600 24px Hanken Grotesk'; g.fillText(title, 34, y + 58);
-      g.fillStyle = done ? '#5fd39a' : (st === 'ESC' ? '#ee5a45' : '#f7b733'); g.font = '800 18px Hanken Grotesk'; g.textAlign = 'right'; g.fillText(done ? 'RESOLVED' : st, 476, y + 30); g.textAlign = 'left';
+      g.fillStyle = done ? '#5fd39a' : '#9be7ff'; g.font = '700 22px system-ui'; g.fillText(id, 34, y + 30);
+      g.fillStyle = '#f6efe1'; g.font = '600 24px system-ui'; g.fillText(title, 34, y + 58);
+      g.fillStyle = done ? '#5fd39a' : (st === 'ESC' ? '#ee5a45' : '#f7b733'); g.font = '800 18px system-ui'; g.textAlign = 'right'; g.fillText(done ? 'RESOLVED' : st, 476, y + 30); g.textAlign = 'left';
     });
     q2Tex.needsUpdate = true;
   }
@@ -178,10 +178,10 @@ export function createScene(canvas, { onReady } = {}) {
   // ---------- phone on a stand (Homebase)
   const phoneTex = canvasTex(256, 512, (g, w, h) => {
     g.fillStyle = '#12142a'; g.fillRect(0, 0, w, h);
-    g.fillStyle = '#e8eaf8'; g.font = '700 26px Hanken Grotesk'; g.fillText('Good afternoon', 20, 56);
-    g.fillStyle = '#a9aed6'; g.font = '500 15px Hanken Grotesk'; g.fillText('Top 3 for today', 20, 82);
-    ['Send invoice', 'Portfolio shots', 'Reply to quote'].forEach((t, i) => { const y = 110 + i * 66; g.fillStyle = '#1a1d3b'; g.beginPath(); g.roundRect(16, y, 224, 54, 12); g.fill(); g.fillStyle = ['#5b8cff', '#b073ff', '#3ecf8e'][i]; g.fillRect(16, y, 5, 54); g.fillStyle = '#e8eaf8'; g.font = '600 17px Hanken Grotesk'; g.fillText(t, 36, y + 33); });
-    g.fillStyle = '#1a1d3b'; g.beginPath(); g.roundRect(16, 330, 224, 120, 14); g.fill(); g.fillStyle = '#a9aed6'; g.font = '600 13px Hanken Grotesk'; g.fillText('MONEY THIS MONTH', 30, 360); g.fillStyle = '#e8eaf8'; g.font = '800 30px Hanken Grotesk'; g.fillText('60%', 30, 400); g.fillStyle = '#12142a'; g.fillRect(30, 416, 196, 10); g.fillStyle = '#3ecf8e'; g.fillRect(30, 416, 118, 10);
+    g.fillStyle = '#e8eaf8'; g.font = '700 26px system-ui'; g.fillText('Good afternoon', 20, 56);
+    g.fillStyle = '#a9aed6'; g.font = '500 15px system-ui'; g.fillText('Top 3 for today', 20, 82);
+    ['Send invoice', 'Portfolio shots', 'Reply to quote'].forEach((t, i) => { const y = 110 + i * 66; g.fillStyle = '#1a1d3b'; g.beginPath(); g.roundRect(16, y, 224, 54, 12); g.fill(); g.fillStyle = ['#5b8cff', '#b073ff', '#3ecf8e'][i]; g.fillRect(16, y, 5, 54); g.fillStyle = '#e8eaf8'; g.font = '600 17px system-ui'; g.fillText(t, 36, y + 33); });
+    g.fillStyle = '#1a1d3b'; g.beginPath(); g.roundRect(16, 330, 224, 120, 14); g.fill(); g.fillStyle = '#a9aed6'; g.font = '600 13px system-ui'; g.fillText('MONEY THIS MONTH', 30, 360); g.fillStyle = '#e8eaf8'; g.font = '800 30px system-ui'; g.fillText('60%', 30, 400); g.fillStyle = '#12142a'; g.fillRect(30, 416, 196, 10); g.fillStyle = '#3ecf8e'; g.fillRect(30, 416, 118, 10);
   });
   const phone = new THREE.Group(); phone.position.set(-1.1, 0, 1.9); phone.rotation.set(0, 0.35, 0); scene.add(phone);
   const pBody = rbox(0.62, 1.1, 0.07, 0.08, 0x0b0c18, 0.35); pBody.position.set(0, 0.62, 0); pBody.rotation.x = -0.28; phone.add(pBody);
@@ -356,8 +356,8 @@ export function createScene(canvas, { onReady } = {}) {
       g.fillStyle = '#fffaf0'; g.beginPath(); g.roundRect(8, 8, 496, 240, 26); g.fill();
       g.fillStyle = hex(color); g.beginPath(); g.roundRect(8, 8, 120, 240, [26, 0, 0, 26]); g.fill();
       g.fillStyle = '#14211f'; g.font = '800 40px Bricolage Grotesque, sans-serif'; g.textAlign = 'center'; g.fillText(id, 68, 140);
-      g.textAlign = 'left'; g.font = '700 34px Hanken Grotesk, sans-serif'; wrap(g, t, 150, 110, 330, 42);
-      g.font = '600 24px Hanken Grotesk, sans-serif'; g.fillStyle = '#0f6b63'; g.fillText('RESOLVED', 150, 215);
+      g.textAlign = 'left'; g.font = '700 34px system-ui, sans-serif'; wrap(g, t, 150, 110, 330, 42);
+      g.font = '600 24px system-ui, sans-serif'; g.fillStyle = '#0f6b63'; g.fillText('RESOLVED', 150, 215);
     });
     const m = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 0.75), new THREE.MeshBasicMaterial({ map: tex, transparent: true, toneMapped: false }));
     m.userData = { base: new THREE.Vector3(2.9 + n * 0.5, 2.5 + ((n * 7) % 4) * 0.5, -0.2 + n * 0.3), n };
@@ -366,7 +366,7 @@ export function createScene(canvas, { onReady } = {}) {
 
   // ---------- screen content
   const imgs = {};
-  const load = (name) => new Promise((res) => { const im = new Image(); im.onload = () => { imgs[name] = im; res(); }; im.onerror = res; im.src = `assets/${name}.webp`; });
+  const load = (name) => new Promise((res) => { const im = new Image(); im.onload = () => { imgs[name] = im; res(); }; im.onerror = res; im.src = `assets/${name}.webp?v=10`; });
   const names = ['store-shop', 'homebase', 'maimai', 'cabcheck', 'livetranscriber', 'tickethelper'];
   const loaded = Promise.all(names.map(load)).then(() => {
     for (const [k, mesh] of Object.entries(frameTex)) if (imgs[k]) { const t = new THREE.Texture(imgs[k]); t.colorSpace = THREE.SRGBColorSpace; t.needsUpdate = true; mesh.material.map = t; mesh.material.color.set(0xffffff); mesh.material.needsUpdate = true; }
@@ -379,7 +379,7 @@ export function createScene(canvas, { onReady } = {}) {
   }
   function drawIdle(g, t) {
     const grad = g.createLinearGradient(0, 0, 1280, 720); grad.addColorStop(0, '#0f6b63'); grad.addColorStop(1, '#0b3d39'); g.fillStyle = grad; g.fillRect(0, 0, 1280, 720);
-    g.fillStyle = '#9be7ff'; g.font = '600 26px Hanken Grotesk, monospace'; g.textAlign = 'left';
+    g.fillStyle = '#9be7ff'; g.font = '600 26px system-ui, monospace'; g.textAlign = 'left';
     ['> open queue', '#001  orders lost in DMs ........ building', '#002  forgot what to do first ... building', '#003  who is next on the cab .... building', '#004  which button is broken ...... building', '#005  missed what was said ...... building', '#006  same reply, typed again ... building', '', '> scroll to close the tickets'].forEach((l, i) => g.fillText(l, 70, 130 + i * 56));
     if (Math.floor(t * 2) % 2 === 0) { g.fillStyle = '#f7b733'; g.fillRect(630, 130 + 8 * 56 - 24, 16, 30); }
   }

@@ -2,6 +2,7 @@
 // Screens, pictures, Suki, the bell and the tickets stay live; everything else they replace is hidden.
 import * as THREE from 'three';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 
 const hideOld = (o) => {
   if (o.userData.keep) return;
@@ -14,8 +15,8 @@ export async function loadRoom(scene, { small }) {
   const names = ['room', 'desk', 'props'];
   try {
     const [gltf, ...maps] = await Promise.all([
-      new GLTFLoader().loadAsync('assets/room/room.glb?v=1'),
-      ...names.map((n) => textures.loadAsync(`assets/room/${n}${small ? '-s' : ''}.webp?v=1`)),
+      new GLTFLoader().setDRACOLoader(new DRACOLoader().setDecoderPath('vendor/three-187/examples/jsm/libs/draco/gltf/')).loadAsync('assets/room/room.glb?v=2'),
+      ...names.map((n) => textures.loadAsync(`assets/room/${n}${small ? '-s' : ''}.webp?v=2`)),
     ]);
     hideOld(scene);
     gltf.scene.traverse((o) => {

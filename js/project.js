@@ -1,4 +1,4 @@
-import Lenis from '../vendor/lenis.mjs';
+import Lenis from '../vendor/lenis-1.3.30.mjs';
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!reduced) { const l = new Lenis({ lerp: 0.09 }); const raf = (t) => { l.raf(t); requestAnimationFrame(raf); }; requestAnimationFrame(raf); document.documentElement.classList.add('lenis'); }
 const io = new IntersectionObserver((es) => es.forEach((e) => e.isIntersecting && e.target.classList.add('in')), { threshold: 0.12 });

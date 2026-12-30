@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6efe1"><meta property="og:type" content="website">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="icon" type="image/png" href="../cab/images/favicon-64.png"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f6efe1"><meta property="og:type" content="website">
 <meta property="og:title" content="Live Transcriber and TicketHelper · Carl Andrei Cuizon">
 <meta property="og:description" content="Two Windows tools: live captions and meeting summaries that run on your own PC, and a support-ticket drafting assistant.">
 <meta property="og:url" content="https://carl-cuizon-portfolio.vercel.app/projects/desk-tools.html">
@@ -6,7 +6,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="../css/site.css?v=9"><link rel="stylesheet" href="../css/dt.css?v=9"><title>Live Transcriber and TicketHelper · Carl Andrei Cuizon</title><meta name="description" content="Two Windows tools: live captions and meeting summaries that run on your own PC, and a support-ticket drafting assistant."><link rel="stylesheet" href="../css/studio.css?v=9"></head>
+<link rel="stylesheet" href="../css/site.css?v=10"><link rel="stylesheet" href="../css/dt.css?v=10"><title>Live Transcriber and TicketHelper · Carl Andrei Cuizon</title><meta name="description" content="Two Windows tools: live captions and meeting summaries that run on your own PC, and a support-ticket drafting assistant."><link rel="stylesheet" href="../css/studio.css?v=10"></head>
 <body class="dt pg">
 <header class="nav"><a class="brand" href="../index.html">← Carl Andrei Cuizon</a><ul><li><a href="../index.html#work">The desk</a></li><li><a href="mailto:carlandreicuizon@gmail.com">Contact</a></li></ul></header>
 <main>
@@ -15,7 +15,7 @@
 <h1 data-r>Call notes written and <em>replies drafted</em></h1>
 <p class="lede" data-r style="--d:100ms">Two small Windows tools I built because I was tired of missing words on calls and retyping the same support reply. Both can run entirely on your own PC. Screens use demo data.</p>
 <div class="pills" data-r style="--d:200ms"><span class="pill">Python</span><span class="pill">faster-whisper</span><span class="pill">Ollama (local AI)</span><span class="pill">PyInstaller</span><span class="pill">Automated tests</span></div>
-<div class="win heroshot" data-r><div class="bar"><i></i><i></i><i></i><span>livetranscriber.exe</span></div><img src="../assets/livetranscriber.webp" alt="Live Transcriber with demo captions"></div>
+<div class="win heroshot" data-r><div class="bar"><i></i><i></i><i></i><span>livetranscriber.exe</span></div><img src="../assets/livetranscriber.webp?v=10" alt="Live Transcriber with demo captions" width="940" height="529" decoding="async" fetchpriority="high" srcset="../assets/livetranscriber-720.webp?v=10 720w, ../assets/livetranscriber.webp?v=10 940w" sizes="(max-width:760px) 92vw, 1120px"></div>
 </div></section>
 
 <section class="sec"><div class="wrap">
@@ -39,12 +39,12 @@
 <p class="sub" data-r>Drag the line.</p>
 <div class="ba" data-r>
   <div class="layer chaos"><div class="msg"><small>Ticket</small>"I bought the starter pack and the items never showed up."</div><div class="stick">search the macro list... which one was it?</div><div class="msg me"><small>You, typing</small>Hi there, thanks for letting us know and sorry for the wait. We found your purchase and</div><div class="stick" style="--r:3deg;background:#ffb4a8">then write the internal note too</div></div>
-  <div class="layer after"><img src="../assets/tickethelper.webp" alt="TicketHelper"></div>
+  <div class="layer after"><img src="../assets/tickethelper.webp?v=10" alt="TicketHelper" width="1280" height="800" decoding="async" loading="lazy" srcset="../assets/tickethelper-720.webp?v=10 720w, ../assets/tickethelper.webp?v=10 1280w" sizes="(max-width:760px) 92vw, 1120px"></div>
   <span class="tagl l">Typing it again</span><span class="tagl r">TicketHelper</span><div class="handle"></div><input type="range" min="2" max="98" value="50" aria-label="Compare before and after">
 </div></div></section>
 
 <section class="sec"><div class="wrap"><p class="eyebrow">recording</p><h2 data-r>Both demos, recorded.</h2>
-<div class="win case" data-r><div class="bar"><i></i><i></i><i></i><span>demo.webm</span></div><video data-clip muted loop playsinline preload="metadata" poster="../assets/livetranscriber.webp"><source src="../assets/clips/desk-tools.webm" type="video/webm"></video></div></div></section>
+<div class="win case" data-r><div class="bar"><i></i><i></i><i></i><span>demo.webm</span></div><video data-clip muted loop playsinline preload="none" width="1280" height="720" poster="../assets/livetranscriber.webp?v=10"><source src="../assets/clips/desk-tools.webm?v=10" type="video/webm"></video></div></div></section>
 
 <section class="sec"><div class="wrap"><p class="eyebrow">spec sheet</p><h2 data-r>Private by default.</h2>
 <table class="spec" data-r>
@@ -58,7 +58,7 @@
 
 <div class="wrap"><div class="next"><a href="cab-check.html"><small>Previous · #004</small>← Cab check</a><a href="admin-va-samples.html"><small>Next · #007</small>Admin and VA samples →</a></div></div>
 </main>
-<script type="module" src="../js/project.js"></script>
+<script type="module" src="../js/project.js?v=10"></script>
 <script type="module">
 const macros=['Hi there,\n\nThanks for letting us know, and sorry for the wait. We found your purchase and added the items to your account. Please restart the game and they should appear.\n\nKind regards','Hi there,\n\nSorry you are locked out. Please use the account recovery link on the login screen and follow the steps. If it does not arrive in 10 minutes, reply here and we will check it for you.\n\nKind regards','Hi there,\n\nThanks for getting in touch. Refunds depend on the purchase date and what was used. Could you tell us the order number so we can check it?\n\nKind regards'];
 const draft=document.getElementById('draft');let ty;
